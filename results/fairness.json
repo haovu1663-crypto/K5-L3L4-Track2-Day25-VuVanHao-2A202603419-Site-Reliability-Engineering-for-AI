@@ -5,65 +5,62 @@
   },
   "shop": {
     "requests": 36,
-    "success_rate": 0.9167,
-    "good_rate": 0.9167,
+    "success_rate": 1.0,
+    "good_rate": 1.0,
     "ttft_ms": {
-      "p50": 156.0,
-      "p95": 625.0,
-      "p99": 718.0
+      "p50": 187.0,
+      "p95": 641.0,
+      "p99": 703.0
     },
     "tpot_ms": {
       "p50": 8.58,
-      "p95": 9.1
+      "p95": 8.58
     },
     "status_codes": {
-      "200": 33,
-      "503": 3
+      "200": 36
     },
     "fallback_share": 0.0,
-    "mean_attempts": 0.917
+    "mean_attempts": 1.0
   },
   "noisy": {
     "requests": 305,
-    "success_rate": 0.3508,
-    "good_rate": 0.3443,
+    "success_rate": 0.3574,
+    "good_rate": 0.3574,
     "ttft_ms": {
-      "p50": 156.0,
-      "p95": 750.0,
-      "p99": 813.0
+      "p50": 172.0,
+      "p95": 703.0,
+      "p99": 797.0
     },
     "tpot_ms": {
-      "p50": 8.58,
-      "p95": 10.06
+      "p50": 8.55,
+      "p95": 8.58
     },
     "status_codes": {
-      "200": 107,
-      "429": 196,
-      "503": 2
+      "200": 109,
+      "429": 196
     },
     "fallback_share": 0.0,
-    "mean_attempts": 0.351
+    "mean_attempts": 0.357
   },
   "all": {
     "requests": 341,
-    "success_rate": 0.4106,
-    "good_rate": 0.4047,
+    "success_rate": 0.4252,
+    "good_rate": 0.4252,
     "ttft_ms": {
-      "p50": 156.0,
-      "p95": 718.0,
-      "p99": 813.0
+      "p50": 172.0,
+      "p95": 641.0,
+      "p99": 797.0
     },
     "tpot_ms": {
-      "p50": 8.58,
-      "p95": 10.06
+      "p50": 8.55,
+      "p95": 8.58
     },
     "status_codes": {
-      "200": 140,
-      "429": 196,
-      "503": 5
+      "200": 145,
+      "429": 196
     },
     "fallback_share": 0.0,
-    "mean_attempts": 0.411
+    "mean_attempts": 0.425
   },
   "meta": {
     "scenario": "fairness",
@@ -71,6 +68,6 @@
     "policy_sha256": "6fd6d28aa353ba4394b9eb6338e3afe7f3fd677fb38b707c6590df2a10118b39",
     "python": "3.12.10",
     "machine": "AMD64",
-    "finished_at": "2026-12-11T20:22:30+0700"
+    "finished_at": "2026-12-11T20:27:04+0700"
   }
 }
