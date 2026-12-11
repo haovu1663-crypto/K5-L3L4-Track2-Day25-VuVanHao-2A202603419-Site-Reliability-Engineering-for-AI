@@ -89,7 +89,7 @@ Mọi quyết định của gateway gọi hook trong `submission/policy.py`, nê
 
 ## Tài liệu
 
-[GUIDE](docs/GUIDE.md) (đề bài và nền kiến thức) · [CHECKPOINTS](CHECKPOINTS.md) · [RUBRIC](RUBRIC.md) · [RULES](RULES.md) · [SUBMISSION](SUBMISSION.md) · [SETUP](docs/SETUP.md) · [TROUBLESHOOTING](docs/TROUBLESHOOTING.md)
+[GUIDE](docs/GUIDE.md) (đề bài và nền kiến thức) · [CHECKPOINTS](CHECKPOINTS.md) · · [SUBMISSION](SUBMISSION.md) · [SETUP](docs/SETUP.md) · [TROUBLESHOOTING](docs/TROUBLESHOOTING.md)
 
 ## Nguồn tham khảo
 
