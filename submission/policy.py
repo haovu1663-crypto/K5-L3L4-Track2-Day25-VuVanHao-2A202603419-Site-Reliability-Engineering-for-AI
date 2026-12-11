@@ -10,15 +10,15 @@ CONFIG = {
     "fallback_model": "fallback-small",
     "max_attempts": 3,               # 1 try + 2 retries; more just multiplies load on a sick provider
     "request_timeout_s": 1.5,        # W=0.39s normally; ~4x W so hung calls leave room to retry/fallback; verify with chaos
-    "max_inflight": 16,              # Little: 6 slots + (800-125ms)/(0.39s/6) ~= 6+10
-    "tenant_rate_per_s": 9.0,        # shop 8 req/s < rate; rate+5 <= ITPM cap 13.9 req/s
-    "tenant_burst": 8,               # noisy drains it in ~0.4s; covers Poisson clumps of shop
+    "max_inflight": 18,          # Little: 6 slots + (800-125ms)/(0.39s/6) ~= 6+10
+    "tenant_rate_per_s": 10.0,      # shop 8 req/s < rate; rate+5 <= ITPM cap 13.9 req/s
+    "tenant_burst": 10,            # noisy drains it in ~0.4s; covers Poisson clumps of shop
     "breaker_failure_threshold": 5,
     "breaker_reset_s": 2.0,
 }
 
 # Extra shedding knobs (tune against the TTFT SLO).
-SHED_P95_TTFT_MS = 500.0
+SHED_P95_TTFT_MS = 800.0
 BACKOFF_BASE_S = 0.1
 BACKOFF_CAP_S = 1.0
 

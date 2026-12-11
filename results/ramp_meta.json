@@ -4,13 +4,13 @@
     "availability": 0.99
   },
   "first_step_below_slo_rps": 16,
-  "max_goodput_rps": 16.0,
+  "max_goodput_rps": 15.83,
   "meta": {
     "scenario": "ramp",
     "seed": 25,
-    "policy_sha256": "f977d682a9f08d1af9532e8c75386ad77ca3f4a02c1529bdd9e2a8a51964341d",
+    "policy_sha256": "6fd6d28aa353ba4394b9eb6338e3afe7f3fd677fb38b707c6590df2a10118b39",
     "python": "3.12.10",
     "machine": "AMD64",
-    "finished_at": "2026-12-11T19:43:43+0700"
+    "finished_at": "2026-12-11T20:23:19+0700"
   }
 }
